@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Strata</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="This page doesn't exist. Head back to Strata One, the solid-state home battery.">
+  <meta name="theme-color" content="#1B1D20">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/css/strata.css">
+  <style>
+    .nf { min-height: 100svh; display: flex; align-items: center; padding: 120px 0 80px; }
+    .nf_grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: center; }
+    .nf_text { grid-column: 1 / span 6; }
+    .nf_text p { color: var(--steel); margin: 24px 0 36px; max-width: 42ch; }
+    .nf_text .sec_label { color: var(--steel); }
+    .nf_art { grid-column: 8 / span 4; display: flex; gap: 36px; align-items: center; }
+    .nf_art .gauge { flex-direction: column-reverse; gap: 6px; color: var(--frost); }
+    .nf_art .gauge i { width: 14px; height: 40px; }
+    .nf_art .gauge i.is-on { animation: low 1.6s ease-in-out infinite; }
+    .nf_art p { font-weight: 300; font-stretch: 125%; font-size: 96px; letter-spacing: -.05em; line-height: 1; }
+    @keyframes low { 50% { opacity: .35; } }
+    .hero_actions { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; }
+    @media (max-width: 767px) { .nf_text, .nf_art { grid-column: 1 / -1; } .nf_art { margin-top: 48px; order: -1; } .nf_art p { font-size: 64px; } }
+  </style>
+</head>
+<body>
+<!--SPRITE-->
+<div class="page">
+  <main id="main" class="nf">
+    <div class="wrap nf_grid">
+      <div class="nf_text">
+        <a href="./" aria-label="Strata, home" style="color:inherit;display:inline-flex;margin-bottom:56px"><svg class="logo"><use href="#logo"/></svg></a>
+        <p class="label sec_label"><span class="sec_n">404</span>Not found</p>
+        <h1 class="h1">This page is at 0%.</h1>
+        <p>The link may be old, or the page was never charged in the first place. The 10% we always keep in reserve is the home page.</p>
+        <div class="hero_actions">
+          <a href="./" class="btn is-light">Back to Strata<span class="btn_gauge" aria-hidden="true"><i></i><i></i><i></i></span></a>
+          <a href="preorder.html" class="link">Reserve <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+      <div class="nf_art" aria-hidden="true"><span class="gauge"><i class="is-on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>0%</p></div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

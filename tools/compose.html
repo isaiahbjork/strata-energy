@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Archivo; src: url(/fonts/archivo-wdth.woff2); font-weight: 100 900; font-stretch: 62% 125%; }
+html, body { margin: 0; }
+body { width: 1600px; height: 1200px; background: #1B1D20; position: relative; overflow: hidden; font-family: Archivo, sans-serif; font-stretch: 110%; }
+body.short { height: 1000px; }
+.title { position: absolute; left: 64px; bottom: 52px; color: #fff; font-weight: 600; font-size: 26px; letter-spacing: -.01em; }
+.title span { color: #9A9EA4; font-weight: 400; margin-left: 12px; }
+.browser { position: absolute; border-radius: 14px; overflow: hidden; background: #1a1b1f; box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.bar { height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: #1c1d21; border-bottom: 1px solid rgba(255,255,255,.06); }
+.bar i { width: 12px; height: 12px; border-radius: 50%; background: #3a3c42; }
+.bar b { margin-left: 18px; flex: 0 1 420px; height: 24px; border-radius: 6px; background: #2a2c31; color: #8a9099; font: 400 13px/24px Archivo; padding-left: 12px; }
+.browser img { display: block; width: 100%; }
+.phone { position: absolute; border-radius: 46px; padding: 12px; background: #1b1c20; box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.1); }
+.phone img { display: block; width: 100%; border-radius: 34px; }
+</style></head>
+<body>
+<script>
+const q = new URLSearchParams(location.search);
+const L = q.get('l'), title = q.get('t') || 'Strata Energy', sub = q.get('s') || '';
+const browser = (src, x, y, w, url = 'isaiahbjork.github.io/strata-energy') =>
+  `<div class="browser" style="left:${x}px;top:${y}px;width:${w}px"><div class="bar"><i></i><i></i><i></i><b>${url}</b></div><img src="/tools/out/${src}"></div>`;
+const phone = (src, x, y, w) => `<div class="phone" style="left:${x}px;top:${y}px;width:${w}px"><img src="/tools/out/${src}"></div>`;
+let html = '';
+const a = q.get('a'), b = q.get('b'), c = q.get('c');
+if (L === 'cover') html = browser(a, 100, 90, 1400) ;
+else if (L === 'browser') html = browser(a, 100, 90, 1400);
+else if (L === 'combo') html = browser(a, 64, 110, 1180) + phone(b, 1170, 230, 340);
+else if (L === 'phones') html = phone(a, 170, 90, 380) + phone(b, 610, 60, 380) + phone(c, 1050, 90, 380);
+document.body.insertAdjacentHTML('beforeend', html + `<div class="title">${title}${sub ? `<span>${sub}</span>` : ''}</div>`);
+if (q.get('short')) document.body.classList.add('short');
+Promise.all([...document.images].map((i) => i.decode())).then(() => document.fonts.ready).then(() => (window.__done = true));
+</script>
+</body></html>
