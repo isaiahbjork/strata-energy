@@ -4,6 +4,10 @@ The launch and reservation site for Strata One, a solid-state home battery ("The
 
 ![The charge strip fills to 87% on load, the battery explodes into its parts on scroll, then the capacity picker switches between 30 and 10 kWh](docs/scroll.gif)
 
+**Case study (67 s)** · click the frame to play
+
+[![Strata Energy case study video, 67 seconds](docs/case-study-poster.jpg)](https://isaiahbjork.github.io/strata-energy/case-study.mp4)
+
 **Live site:** https://isaiahbjork.github.io/strata-energy/ · [Reserve page](https://isaiahbjork.github.io/strata-energy/preorder.html)
 
 ## What's inside
