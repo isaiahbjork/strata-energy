@@ -24,7 +24,3 @@ Archivo (variable, width and weight) and Martian Mono (Evil Martians, variable w
 
 ## Libraries
 three.js (MIT), three-gpu-pathtracer and three-mesh-bvh (MIT, build time only), GSAP + ScrollTrigger (GSAP standard licence), Lenis (MIT), Vite (MIT).
-
-The earlier Google Flow photographs are kept in `photos-incoming/` for reference. They are no longer used, because they each showed a slightly different product.
-
-Strata Energy, its people, installers and numbers are invented for this site.
